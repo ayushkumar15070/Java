@@ -17,5 +17,15 @@ class Java_Variables{
 
         int mynum = 20;
         System.out.println(mynum);
+
+        float mynum2 = 23.34f;
+        System.out.println(mynum2);
+
+        char letter = 'A';
+
+        System.out.println(letter);
+
+        boolean nothing = true;
+        System.out.println(nothing);
     }
 }
