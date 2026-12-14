@@ -8,5 +8,10 @@ class Java_Print_Variables{
 
         System.out.println(firstname + middlename + lastname);
 
+        int a = 10;
+        int b = 34;
+
+        System.out.println(a + b);
+
     }
 }
