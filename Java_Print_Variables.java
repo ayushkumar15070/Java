@@ -12,6 +12,5 @@ class Java_Print_Variables{
         int b = 34;
 
         System.out.println(a + b);
-
     }
 }
