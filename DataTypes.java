@@ -13,14 +13,5 @@ class DataTypes{
     System.out.println(myletter);
     System.out.println(mybool);
     System.out.println(name);
-
-
-    // Primitive Data DataTypes -> A Primitive Data type specifies the type of a variable and the kind of values it can hold.
-
-    byte = Stores whole number from -128 to 127
-    short = Stores whole number from -32768 to 32768 
-    int = Stores whole number from
-
-
     }
 }
