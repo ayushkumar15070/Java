@@ -13,5 +13,8 @@ class DataTypes{
     System.out.println(myletter);
     System.out.println(mybool);
     System.out.println(name);
+
+    long anothername = 1123434343438L;
+    System.out.println(anothername);
     }
 }
