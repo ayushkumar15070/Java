@@ -7,9 +7,15 @@ class Numbers {
         System.out.println(mynum);
 
         // Short DataTypes
-            //    It will store the whole numbers from -32768 to 32767
+            //It will store the whole numbers from -32768 to 32767
 
         short myanothernum = 12122;
         System.out.println(myanothernum);
+
+        // int DataTypes
+            // it will store the whole numnbers from -2147483648 to 2147483647
+        
+        int mynum3 = 121212121;
+        System.out.println(mynum3);
     }
 }
