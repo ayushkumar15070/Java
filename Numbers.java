@@ -35,7 +35,8 @@ class Numbers {
             // It can store the decimal values with a precision of about 16 digits or decimal places
         
         double mynum6 = 23.34344545d;
-        System.out.println(mynum5);
+        System.out.println(mynum6);
+        
     }
 
 }
