@@ -37,6 +37,7 @@ class Numbers {
         double mynum6 = 23.34344545d;
         System.out.println(mynum6);
         
+        
     }
 
 }
