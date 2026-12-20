@@ -4,6 +4,7 @@ class Characters{
 
         char alphabet1 = 'A';
         System.out.println(alphabet1);
+        
 
     }
 }
