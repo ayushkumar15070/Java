@@ -17,7 +17,7 @@ class Characters{
         while (alphabet3 != 100){
             System.out.println(alphabet3);
             i = i + 1;
-            // alphabet3 = (char) i;
+            alphabet3 = (char) i;
         }
 
         System.out.println("All the alphabets are printed");
